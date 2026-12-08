@@ -1,5 +1,5 @@
 
-# BioSkillz CodeStart – Python Foundations
+# 🐍 BioSkillz CodeStart – Python Foundations
 
 A collection of Python programming exercises and practical assignments completed as part of the **BioSkillz CodeStart – Python Foundations Program (Batch 01)**.
 
