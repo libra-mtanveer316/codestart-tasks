@@ -1,150 +1,129 @@
-# CodeStart – Python Foundations
 
-**A Practical Python Programming Repository | BioSkillz CodeStart – Batch 01**
+# BioSkillz CodeStart – Python Foundations
 
-This repository documents my learning journey through the **BioSkillz CodeStart – Python Foundations Program**. It contains weekly programming exercises and practical assignments focused on developing Python fundamentals, logical thinking, and problem-solving skills.
+A collection of Python programming exercises and practical assignments completed as part of the **BioSkillz CodeStart – Python Foundations Program (Batch 01)**.
 
-The repository is organized by week and includes individual Python assignments completed throughout the program.
+This repository documents my learning progress through weekly sessions, focusing on Python fundamentals, logical thinking, programming concepts, and practical problem-solving.
 
----
-
-## Repository Overview
-
-| Details | Information |
-|---|---|
-| Program | BioSkillz CodeStart – Python Foundations |
-| Batch | 01 |
-| Programming Language | Python 3 |
-| Repository Type | Learning & Practical Assignments |
-| Status | Ongoing |
-
-## Repository Structure
+## 📂 Repository Structure
 
 ```text
 codestart-tasks/
+│
+├── README.md
 │
 ├── week-01/
 │   ├── muhammad_tanveer_task_01.py
 │   └── muhammad_tanveer_task_02.py
 │
-├── week-02/
-│   ├── muhammad_tanveer_task_03.py
-│   └── muhammad_tanveer_task_04.py
-│
-└── README.md
+└── week-02/
+    ├── muhammad_tanveer_task_03.py
+    └── muhammad_tanveer_task_04.py
 ```
 
-## Weekly Learning Progress
+## 📚 Weekly Progress
+
+| **Week** | **Sessions** | **Topics** | **Status** |
+|---|---|---|---|
+| Week 01 | 01 & 02 | Python Fundamentals, Strings and Conditional Statements | Completed |
+| Week 02 | 03 & 04 | Loops, Lists and Tuples | Completed |
 
 ### Week 01 – Python Fundamentals
 
-**Sessions 01 & 02**
+**Session 01: Variables, Data Types and Operators**
 
-Core Python concepts, data handling, operators, strings, and conditional logic.
-
-**Topics Covered**
 - Variables and data types
 - User input and type conversion
-- Arithmetic, assignment, comparison, and logical operators
-- String methods, indexing, and slicing
+- Arithmetic and assignment operators
+- Comparison and logical operators
+- Working with numerical expressions
+- Temperature converter
+- Simple calculator
+- Savings tracker
+- Scholarship eligibility checker
+
+**Session 02: Strings and Conditional Statements**
+
+- String creation and manipulation
+- String methods, indexing and slicing
+- String comparison and logical expressions
 - Conditional statements (`if`, `elif`, `else`)
 - Nested conditional statements
-- Basic problem-solving exercises
-
-**Practical Assignments**
-- Variables and Data Types
-- Temperature Converter
-- Simple Calculator
-- Savings Tracker
-- Scholarship Eligibility Checker
-- Name Formatter
-- Email Breakdown
-- Report Card Generator
-- Grade Calculator
-- Login Checker
-
-**Status:** Completed
-
-[View Week 01 Assignments](./week-01/)
-
----
+- Name formatter
+- Email breakdown
+- Report card generator
+- Grade calculator
+- Login checker
 
 ### Week 02 – Loops, Lists and Tuples
 
-**Sessions 03 & 04**
+**Session 03: Loops and Iteration**
 
-Working with iteration and Python collection data structures.
-
-**Topics Covered**
-- For and while loops
-- Range and nested loops
-- Break and continue statements
-- List creation and manipulation
-- Indexing and slicing
-- Built-in list methods
-- Tuple creation and unpacking
-- Removing duplicate elements
-
-**Practical Exercises**
-- Number Guessing Game
-- Character Counting
+- Introduction to `for` and `while` loops
+- Using the `range()` function
+- Nested loops
+- `break` and `continue` statements
+- Number guessing game
+- Character counting
 - Loop-based programming exercises
-- List and Tuple operations
 
-**Status:** Completed
+**Session 04: Lists and Tuples**
 
-[View Week 02 Assignments](./week-02/)
+- Creating and working with lists
+- Accessing elements using indexing
+- List slicing and manipulation
+- Built-in list methods
+- Creating and accessing tuples
+- Tuple unpacking
+- Removing duplicate elements
+- Practical list and tuple operations
 
----
+## 🛠️ Technologies & Tools
 
-## Technical Skills Practiced
+- Python 3
+- Visual Studio Code
+- Git
+- GitHub
 
-| Category | Skills & Concepts |
-|---|---|
-| Programming Language | Python 3 |
-| Core Fundamentals | Variables, Data Types, Operators |
-| String Handling | String Methods, Indexing, Slicing |
-| Control Flow | Conditional Statements, Loops |
-| Data Structures | Lists, Tuples |
-| Problem Solving | Logical Thinking, Basic Algorithms |
-| Development Tools | Visual Studio Code, Git, GitHub |
+## 🚀 Getting Started
 
-## Getting Started
-
-To explore or run the assignments locally:
-
-**1. Clone the repository**
+Clone this repository:
 
 ```bash
 git clone https://github.com/libra-mtanveer316/codestart-tasks.git
 ```
 
-**2. Navigate to the project directory**
+Navigate to the project:
 
 ```bash
 cd codestart-tasks
 ```
 
-**3. Run a Python assignment**
+Run a Week 01 assignment:
 
 ```bash
 python week-01/muhammad_tanveer_task_01.py
 ```
 
-You can replace the filename with any other assignment available in the repository.
+Run a Week 02 assignment:
 
-## Learning Objectives
+```bash
+python week-02/muhammad_tanveer_task_03.py
+```
 
-Through these practical exercises, I am working towards:
+You can replace the filenames with any other Python assignment available in the respective weekly folders.
 
-- Building a strong foundation in Python programming.
-- Improving logical reasoning and problem-solving abilities.
-- Understanding programming structures and data handling.
-- Writing readable and organized Python code.
-- Practicing debugging and handling common programming errors.
-- Applying theoretical concepts through hands-on exercises.
+## 🎯 Learning Objectives
 
-## About the Author
+- Build a strong foundation in Python programming.
+- Understand variables, data types and operators.
+- Work with strings and conditional logic.
+- Develop an understanding of loops and iteration.
+- Practice using Python lists and tuples.
+- Improve logical thinking and problem-solving skills.
+- Write and organize readable Python code.
+
+## 👨‍💻 Author
 
 **Muhammad Tanveer**
 
@@ -154,8 +133,8 @@ GitHub: [@libra-mtanveer316](https://github.com/libra-mtanveer316)
 
 ---
 
-**Program:** BioSkillz CodeStart – Python Foundations  
+**Program:** BioSkillz CodeStart – Python Foundations
+
 **Batch:** 01
 
-*Consistent learning, practical implementation, and continuous improvement.*
-
+*Learning by coding, practicing, and improving every week.*
